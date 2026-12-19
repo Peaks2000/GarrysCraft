@@ -1,5 +1,7 @@
 # GarrysCraft (Previously known as mcgm)
 
+This was a fun project I made in the April Holidays when I was bored,it is just fun do not expect any updates.
+
 Experimental Minecraft Java <-> Garry's Mod bridge.
 
 No real Minecraft Server is involved which I thought was awesome
